@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos de Videojuegos - Canvas</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #be97cd;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #00fff0;
+            text-shadow: 0 0 10px rgba(0, 255, 240, 0.5);
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #8a8a1a;
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            width: 90%;
+            max-width: 800px;
+        }
+
+        .btn-proyecto {
+            display: block;
+            text-align: center;
+            padding: 20px;
+            background-color: #162447;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            border: 2px solid #00fff0;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn-proyecto:hover {
+            background-color: #00fff0;
+            color: #1a1a2e;
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px #00fff0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Proyectos de Videojuegos - Canvas</h1>
+
+
+    <div class="menu-container">
+        <a class="btn-proyecto" href="Figuras Geometricas/index.html">1. Figuras Geométricas</a>
+        <a class="btn-proyecto" href="Lienzo/index.html">2. El Lienzo</a>
+        <a class="btn-proyecto" href="Paisaje/index.html">3. Paisaje Canvas</a>
+        <a class="btn-proyecto" href="Laberinto/index.html">4. Juego del Laberinto</a>
+        <a class="btn-proyecto" href="Graficos/index.html">5. Gráficos 2D</a>
+    </div>
+
+</body>
+</html>
